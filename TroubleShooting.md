@@ -1,0 +1,47 @@
+# TroubleShooting
+
+## 1. 키보드 숨기는 기능
+
+### 문제 
+- 키보드를 올리는 부분은 구현하였지만 키보드를 내리는 부분을 어떻게 구현할지 모르겠었습니다.  
+### 이유 
+- 이전 프로젝트에서는 다른 뷰를 클릭할 경우 키보드를 내렸지만, 텍스트 뷰의 제약사항을 safeAreaLayoutGuide로 설정하여 다른 뷰를 클릭할 경우가 없었습니다.  
+### 해결 
+- TextView의 KeyboardDissmissMode를 .onDrag로 설정하여 텍스트 뷰에서 드래그가 될 경우 키보드가 내려가도록 설정하였습니다.
+
+## 2. TimeInterval 설정
+
+### 문제 
+- sample에 있는 시간 정보를 Date타입으로 변경하였음에도 시간이 잘 표현되지 않았습니다.  
+### 이유 
+- JsonModel에서 createdAt을 TimeIntervalSince1970으로 변형하지 않고, Date타입으로 가져왔었던 부분이 문제였습니다.  
+### 해결 
+- createdAt을 TimeInterval타입으로 받아와 Date타입으로 변형하여 String값을 반환하는 함수를 TimeInterval에 Extension 해주었습니다.  
+
+## 3. 가로와 세로모드의 셀 높이
+
+### 문제 
+- 가로모드에서 셀 높이는 적절한 반면, 가로모드에서는 셀 높이가 작아서 레이블의 텍스트가 찌그러지는 문제가 발생하였습니다.  
+### 이유 
+- CollectionView에서 Compositional Layout에서 itemSize, groupSize의 height를 ``.fractionalHeight(0.1)`로 설정한 것이 문제였습니다.  
+### 해결 
+- itemSize와 groupSize의 height를 .absolute(44)로 고정된 높이를 설정해주어 해결되었습니다.  
+
+## 4. 키보드 악세서리 위치
+
+### 문제 
+- 사용자 입장에서 오른손으로 핸드폰을 조작하는 경우가 많기에 오른쪽에 버튼이 있는 것이 좋다고 생각하여 오른쪽 끝에 악세사리를 달고 싶었습니다  
+이를 위해 제약사항을 걸어보았지만, 해결이 되지 않았습니다.  
+### 이유 
+- UIToolBar가 기본적으로 UIToolBarItem을 왼쪽부터 추가를 해주기 때문이었습니다.  
+### 해결
+- barButtonSystemItme인 .flexibleSpace로 비어있는 아이템을 추가해주어 버튼 아이템을 오른쪽으로 옮겨주었습니다  
+
+## 5. KeyboardManager 타입
+
+### 문제 
+- 구조체로 KeyboardManager를 구현해주려고하였는데 구조체로 해줄수가 없었습니다  
+### 이유 
+- 해당 타입 내부에 @objc 함수가 존재하여서 class 타입으로 생성해주어야 하기때문이었습니다.  
+### 해결 
+- 해당 타입을 class로 변경해주었습니다.  
