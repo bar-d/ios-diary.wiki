@@ -72,6 +72,6 @@
 |일기장 디테일 뷰 오토레이아웃|
 | <img src = "https://i.imgur.com/g9vHt84.gif" width="600" height="600">|
 
-## [1️⃣ Step1_Wiki](https://github.com/bar-d/ios-open-market/wiki/Step1)
+## [1️⃣ Step1_Wiki](https://github.com/bar-d/ios-diary/wiki/1%EF%B8%8F%E2%83%A3-Step1_Wiki)
 ## [2️⃣ Step2_Wiki](https://github.com/bar-d/ios-open-market/wiki/Step2)
 ## [3️⃣ Step3_Wiki](https://github.com/bar-d/ios-open-market/wiki/Step3)
