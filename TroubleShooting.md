@@ -87,3 +87,13 @@
 ### 해결 
 
 <br>
+
+## 10. SessionProtocol Generic Type
+### 문제
+- 이미지를 `weatherRequest`를 통해 dataTasking을 해주었더니 response 에러 발생
+### 이유 
+- sessionProtocol 내부에 해당 데이터를 제이슨 파일로 디코딩해주는 메서드가 있어서 해당 부분에서 response 에러 발생 
+### 해결 
+- `weatherRequest`의 url을 받아와 `URLSession`으로 작업을 해주고 dataTask 함수 내부 코드 작성
+<br>
+
