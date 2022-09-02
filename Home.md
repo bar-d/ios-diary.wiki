@@ -73,5 +73,5 @@
 | <img src = "https://i.imgur.com/g9vHt84.gif" width="600" height="600">|
 
 ## [1️⃣ Step1_Wiki](https://github.com/bar-d/ios-diary/wiki/1%EF%B8%8F%E2%83%A3-Step1_Wiki)
-## [2️⃣ Step2_Wiki](https://github.com/bar-d/ios-open-market/wiki/Step2)
-## [3️⃣ Step3_Wiki](https://github.com/bar-d/ios-open-market/wiki/Step3)
+## [2️⃣ Step2_Wiki](https://github.com/bar-d/ios-diary/wiki/2%EF%B8%8F%E2%83%A3-Step2_Wiki)
+## [3️⃣ Step3_Wiki](https://github.com/bar-d/ios-diary/wiki/3%EF%B8%8F%E2%83%A3-Step3_Wiki)
